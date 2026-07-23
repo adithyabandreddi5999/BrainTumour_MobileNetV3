@@ -1,0 +1,28 @@
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore jupyter notebooks (unless specifically needed)
+*.ipynb
+
+# Ignore datasets
+brain-tumor-mri-dataset/
+*.zip
+
+# Ignore local output images/logs
+*.png
+*.jpg
+*.log
+run_commands.txt
+deploy.ps1
+
+# Ignore environments
+.env
+venv/
+env/
+anaconda3/
+
+# Ignore artifacts
+ADITHYA_CAPSTONE_PROPOSAL.pdf
+thesis_document.md
+presentation_review2.html
